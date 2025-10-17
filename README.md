@@ -3,7 +3,8 @@ Incremental DDoS detection pipeline — chunked training &amp; inference on CIC-
 
 
 ## Key highlights
-- Incremental (chunked) training on Day1 (~8.3M rows) with checkpointing.
-- Chunked evaluation & inference on Day2 (~1.86M rows); outputs metadata + `predicted_label`.
-- Models: XGBoost (warm-start), LightGBM (init_model), scikit-learn MLP & GaussianNB (partial_fit).
+- Incremental (chunked) training on Day1 with checkpointing.
+- Chunked evaluation & inference on Day2; outputs metadata + `predicted_label`.
+- Models: XGBoost (warm-start), LightGBM (init_model), scikit-learn MLP & GaussianNB (partial_fit) used
+- XGBoost (warm-start) selected as Best Model 
 - Preprocessing: CICFlowMeter → cleaning → SMOTE (optional) → PCA → PC1..PC6.
